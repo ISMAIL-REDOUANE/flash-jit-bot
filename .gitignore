@@ -1,0 +1,15 @@
+# Rust
+target/
+
+# Foundry
+out/
+cache/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

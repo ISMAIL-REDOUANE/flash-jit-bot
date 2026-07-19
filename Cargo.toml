@@ -1,0 +1,25 @@
+[package]
+name = "flash-jit-bot"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+alloy = { version = "0.8", features = [
+    "rpc-types-eth",
+    "providers",
+    "signers",
+    "signer-local",
+    "network",
+    "pubsub",
+    "sol-types",
+    "transport-ws",
+    "reqwest",
+] }
+alloy-provider = { version = "0.8", default-features = false, features = [
+    "ws",
+    "reqwest",
+] }
+tokio = { version = "1", features = ["full"] }
+dotenvy = "0.15"
+eyre = "0.6"
+futures-util = "0.3"
