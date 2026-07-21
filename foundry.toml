@@ -4,3 +4,6 @@ out = "out"
 libs = []
 solc = "0.8.26"
 evm_version = "cancun"
+via_ir = true
+optimizer = true
+optimizer_runs = 1000000
